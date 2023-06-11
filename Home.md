@@ -1,0 +1,2 @@
+Welcome to the Collage wiki! MAKE PICS! ![bitmoji](https://sdk.bitmoji.com/render/panel/c42a7b58-1254-4e73-a64c-5d3dfa9d9024-11fa116b-15f5-43b4-8fa7-6da74ec0c5a7-v1.png?transparent=1&palette=1&width=246)
+![bitmoji](https://sdk.bitmoji.com/render/panel/1eb63610-73fb-4bb3-9e5a-775ba90c8563-11fa116b-15f5-43b4-8fa7-6da74ec0c5a7-v1.png?transparent=1&palette=1&width=246)![bitmoji](https://sdk.bitmoji.com/render/panel/4c8a5578-a6b5-417f-998f-ba8b1fa7ca1c-11fa116b-15f5-43b4-8fa7-6da74ec0c5a7-v1.png?transparent=1&palette=1&width=246)
